@@ -4,5 +4,5 @@ This is my own algorithm to convert Gregorian calendar to Persian(Jalali) calend
 
 ## This project contains:
 1. [Java class library for import and use in Java/Android projects.](../wiki/Java-Android-class-library)
-2. JavaScript js file for include and use in web applications.
+2. [JavaScript js file for include and use in web applications.](../wiki/JavaScript-js-file)
 3. Python module for import and use in python projects.
