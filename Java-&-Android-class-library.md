@@ -186,9 +186,13 @@ int month = pc.Utility.getMonthOf(int Year, int Month, int Day);
 ***
 
 * <a id="gdo"></a>`getDayOf()` Returns Day for the specified date in persian.
+
 Arguments:
+
 Integer values for Year, Month and Day
+
 _int Year, int Month, int Day_
+
 Return value: _Integer_
 
 Eg:
@@ -207,6 +211,7 @@ Arguments:
 String format as follow:
 
 _"YYYY-MM-DD"_
+
 _"YYYY/MM/DD"_
 
 Return value: _Integer_
@@ -248,6 +253,7 @@ Arguments:
 String format as follow:
 
 _"YYYY-MM-DD"_
+
 _"YYYY/MM/DD"_
 
 Return value: _Integer_
@@ -287,6 +293,7 @@ Arguments:
 String format as follow:
 
 _"YYYY-MM-DD"_
+
 _"YYYY/MM/DD"_
 
 Return value: _Integer_
